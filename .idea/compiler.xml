@@ -7,6 +7,7 @@
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
         <module name="reverse-palindrome" />
+        <module name="remove-1-char-palindrome" />
       </profile>
     </annotationProcessing>
   </component>
